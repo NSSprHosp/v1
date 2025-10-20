@@ -23,7 +23,7 @@
   </div>
   <script>
     const page = new URL(window.location);
-    const formUrl = apps.searchParams.get('page');
+    const formUrl = page.searchParams.get('page');
     const url = decodeURIComponent(formUrl)
           document.getElementById('myframe').src = url
   </script>
